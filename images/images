@@ -1,1 +1,13 @@
+var GITHUB_TOKEN = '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';
 
+var REPO_OWNER = 'KCY8888';
+
+var REPO_NAME = 'tuk';
+
+var BRANCH = 'main';
+
+var IMAGE_API_URL = 'https://keai.keai.shop/.v1';
+
+var IMAGE_API_KEY = 'sk-DQr9juMYaT3WKbpyxH73ohyd03dS53Wn3WJIUS1aYyJQSBMV';
+
+var IMAGE_MODEL = 'nai-diffusion-[0.15]';
